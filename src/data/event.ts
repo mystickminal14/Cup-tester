@@ -129,7 +129,7 @@ export const event = {
     { name: "The Barista's Coffee School", logo: asset('/images/partners/bcs.webp'), href: 'https://baristascoffeeschool.com.np/' },
     { name: 'Jewel Himalayan Products', logo: asset('/images/partners/jewel-himalayan.webp'), href: 'https://www.facebook.com/115726014446303' },
     { name: 'Lekali Coffee Estate', logo: asset('/images/partners/lekali.webp'), href: 'https://www.instagram.com/lekali_coffee/?hl=en' },
-    { name: 'Lakecity Coffee', logo: asset('/images/partners/lakecity.webp'), href: 'https://www.google.com/search?q=Lakecity+Coffee+Nepal' },
+    { name: 'Lakecity Coffee', logo: asset('/images/partners/lake-city.webp'), href: 'https://www.google.com/search?q=Lakecity+Coffee+Nepal' },
   ] as { name: string; logo: string; href?: string }[],
 
   registration: {
@@ -296,7 +296,7 @@ export const archive: ArchiveEdition[] = [
       { name: "The Barista's Coffee School", logo: asset('/images/partners/bcs.webp') },
       { name: 'Jewel Himalayan Products', logo: asset('/images/partners/jewel-himalayan.webp') },
       { name: 'Lekali Coffee Estate', logo: asset('/images/partners/lekali.webp') },
-      { name: 'Lakecity Coffee', logo: asset('/images/partners/lakecity.webp') },
+      { name: 'Lakecity Coffee', logo: asset('/images/partners/lake-city.webp') },
     ],
   },
   {
