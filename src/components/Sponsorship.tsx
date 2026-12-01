@@ -271,7 +271,7 @@ export function Sponsorship() {
           </motion.p>
         </div>
 
-        <ul className="mx-auto mt-12 flex max-w-5xl flex-wrap items-start justify-center gap-x-6 gap-y-10 sm:gap-x-10">
+        <ul className="mx-auto mt-12 flex max-w-5xl flex-wrap items-start justify-center gap-y-10">
           {sponsorTiers.map((t, i) => {
             const body = (
               <>
@@ -297,7 +297,8 @@ export function Sponsorship() {
             const cls = 'group flex flex-col items-center text-center'
             return (
               <motion.li
-                key={t.tier}
+                key={`${t.tier}-${t.name ?? i}`}
+                className="flex w-1/2 justify-center px-2 sm:w-1/3 lg:w-1/4"
                 initial={{ opacity: 0, y: 16 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}

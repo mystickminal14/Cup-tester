@@ -341,7 +341,10 @@ export const sponsors: Sponsor[] = [
 /** 2026 sponsorship line-up, shown right above the gallery. `name: null` → "To be determined". */
 export const sponsorTiers: { tier: string; name: string | null; logo: string | null; href?: string; dark?: boolean }[] = [
   { tier: 'Title Sponsor', name: 'Katmandu Coffee', logo: asset('/images/sponsors/katmandu-coffee.svg'), href: 'https://katmanducoffee.com/' },
-  { tier: 'Brought to you by', name: 'Himalayan Java Coffee', logo: asset('/images/sponsors/himalayan-java.webp'), href: 'https://himalayanjava.com/' },
+  { tier: 'Powered by', name: 'Himalayan Java Coffee', logo: asset('/images/sponsors/himalayan-java.webp'), href: 'https://himalayanjava.com/' },
+  { tier: 'Gold Sponsor', name: 'Himalayan Coffee Trading', logo: asset('/images/sponsors/himalayan-coffee-trading.webp') },
+  { tier: 'Silver Sponsor', name: 'Blue Sheep Coffee Roastery', logo: asset('/images/sponsors/blue-sheep.webp') },
+  { tier: 'Silver Sponsor', name: 'Officine Brugnetti', logo: asset('/images/sponsors/brugnetti.webp') },
   { tier: 'Partner', name: null, logo: asset('/images/cup-tasters-logo.webp'), dark: true },
 ]
 
